@@ -1,0 +1,52 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Notes Keeper Pro</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <h1>📝 Notes Keeper Pro</h1>
+        <p>Manage your notes easily</p>
+    </header>
+
+    <div class="note-form">
+        <input type="text" id="title" placeholder="Enter note title">
+
+        <select id="category">
+            <option>Personal</option>
+            <option>Work</option>
+            <option>Study</option>
+            <option>Ideas</option>
+        </select>
+
+        <textarea id="content"
+            placeholder="Write your note here..."></textarea>
+
+        <button onclick="addNote()">Add Note</button>
+    </div>
+
+    <input type="text" id="search"
+        placeholder="Search notes..."
+        oninput="displayNotes()">
+
+    <div class="filters">
+        <button onclick="setFilter('all')">All Notes</button>
+        <button onclick="setFilter('pinned')">Pinned</button>
+        <button onclick="setFilter('Personal')">Personal</button>
+        <button onclick="setFilter('Work')">Work</button>
+        <button onclick="setFilter('Study')">Study</button>
+        <button onclick="setFilter('Ideas')">Ideas</button>
+    </div>
+
+    <div id="notesList" class="notes-list"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
